@@ -1,0 +1,364 @@
+ABO	Arq Bras Oftalmol	Arq. Bras. Oftalmol.	Arquivos Brasileiros De Oftalmologia
+AI	Radiol Artif Intell	Radiol. Artif. Intell.	Radiology. Artificial Intelligence
+AIDS research and treatment	AIDS Res Treat	AIDS Res. Treat.	AIDS Research and Treatment
+AIDS research and treatment.	AIDS Res Treat	AIDS Res. Treat.	AIDS Research and Treatment
+ATS sch	ATS Sch	ATS Sch.	ATS Scholar
+ATS sch.	ATS Sch	ATS Sch.	ATS Scholar
+ATS scholar	ATS Sch	ATS Sch.	ATS Scholar
+ATS scholar.	ATS Sch	ATS Sch.	ATS Scholar
+Acta neuro psychiatrica	Acta Neuropsychiatr	Acta Neuropsychiatr.	Acta Neuropsychiatrica
+Acta neuro-psychiatrica	Acta Neuropsychiatr	Acta Neuropsychiatr.	Acta Neuropsychiatrica
+Acta neurologica Scandinavica	Acta Neurol Scand	Acta Neurol. Scand.	Acta Neurologica Scandinavica
+Acta neurologica Scandinavica.	Acta Neurol Scand	Acta Neurol. Scand.	Acta Neurologica Scandinavica
+Acta neuropsychiatrica	Acta Neuropsychiatr	Acta Neuropsychiatr.	Acta Neuropsychiatrica
+Acta neuropsychiatrica.	Acta Neuropsychiatr	Acta Neuropsychiatr.	Acta Neuropsychiatrica
+Advances in hematology	Adv Hematol	Adv. Hematol.	Advances in Hematology
+Advances in hematology.	Adv Hematol	Adv. Hematol.	Advances in Hematology
+Advances in medicine	Adv Med	Adv. Med.	Advances in Medicine
+Advances in medicine.	Adv Med	Adv. Med.	Advances in Medicine
+Advances in orthopedics	Adv Orthop	Adv. Orthop.	Advances in Orthopedics
+Advances in orthopedics.	Adv Orthop	Adv. Orthop.	Advances in Orthopedics
+Advances in public health	Adv Public Health	Adv. Public Health	Advances in Public Health
+Advances in public health.	Adv Public Health	Adv. Public Health	Advances in Public Health
+Advances in urology	Adv Urol	Adv. Urol.	Advances in Urology
+Advances in urology.	Adv Urol	Adv. Urol.	Advances in Urology
+Am J Resp Crit Care Med	Am J Respir Crit Care Med	Am. J. Respir. Crit. Care Med.	American Journal of Respiratory and Critical Care Medicine
+American College of Physicians self learning series	Am Coll Physicians Self Learn Ser	Am. Coll. Physicians Self Learn. Ser.	American College of Physicians Self Learning Series
+American College of Physicians self learning series.	Am Coll Physicians Self Learn Ser	Am. Coll. Physicians Self Learn. Ser.	American College of Physicians Self Learning Series
+American Thoracic Society scholar	ATS Sch	ATS Sch.	ATS Scholar
+American journal of respiratory and critical care medicine	Am J Respir Crit Care Med	Am. J. Respir. Crit. Care Med.	American Journal of Respiratory and Critical Care Medicine
+American journal of respiratory and critical care medicine.	Am J Respir Crit Care Med	Am. J. Respir. Crit. Care Med.	American Journal of Respiratory and Critical Care Medicine
+Anemia	Anemia	Anemia	Anemia
+Anemia.	Anemia	Anemia	Anemia
+Annals of parasitology	Ann Parasitol	Ann. Parasitol.	Annals of Parasitology
+Annals of parasitology.	Ann Parasitol	Ann. Parasitol.	Annals of Parasitology
+Aquac. nutr	Aquac Nutr	Aquac. Nutr.	Aquaculture Nutrition
+Aquac. nutr.	Aquac Nutr	Aquac. Nutr.	Aquaculture Nutrition
+Aquaculture nutrition	Aquac Nutr	Aquac. Nutr.	Aquaculture Nutrition
+Aquaculture nutrition.	Aquac Nutr	Aquac. Nutr.	Aquaculture Nutrition
+Archivio italiano di anatomia ed embriologia	Ital J Anat Embryol	Ital. J. Anat. Embryol.	Italian Journal of Anatomy and Embryology = Archivio Italiano Di Anatomia Ed Embriologia
+Arq Brasil Oftal	Arq Bras Oftalmol	Arq. Bras. Oftalmol.	Arquivos Brasileiros De Oftalmologia
+Arq. brasil. oft	Arq Bras Oftalmol	Arq. Bras. Oftalmol.	Arquivos Brasileiros De Oftalmologia
+Arq. brasil. oft.	Arq Bras Oftalmol	Arq. Bras. Oftalmol.	Arquivos Brasileiros De Oftalmologia
+Arquivos brasileiros de oftalmologia	Arq Bras Oftalmol	Arq. Bras. Oftalmol.	Arquivos Brasileiros De Oftalmologia
+Arquivos brasileiros de oftalmologia.	Arq Bras Oftalmol	Arq. Bras. Oftalmol.	Arquivos Brasileiros De Oftalmologia
+Artificial intelligence	Radiol Artif Intell	Radiol. Artif. Intell.	Radiology. Artificial Intelligence
+Asian journal of surgery	Asian J Surg	Asian J. Surg.	Asian Journal of Surgery
+Autoimmune diseases	Autoimmune Dis	Autoimmune Dis.	Autoimmune Diseases
+Autoimmune diseases.	Autoimmune Dis	Autoimmune Dis.	Autoimmune Diseases
+BJHM	Br J Hosp Med (Lond)	Br. J. Hosp. Med. (Lond)	British Journal of Hospital Medicine
+Biochemistry research international	Biochem Res Int	Biochem. Res. Int.	Biochemistry Research International
+Biochemistry research international.	Biochem Res Int	Biochem. Res. Int.	Biochemistry Research International
+British journal of hospital medicine	Br J Hosp Med (Lond)	Br. J. Hosp. Med. (Lond)	British Journal of Hospital Medicine
+British journal of hospital medicine (London, England : 2005)	Br J Hosp Med (Lond)	Br. J. Hosp. Med. (Lond)	British Journal of Hospital Medicine
+British journal of hospital medicine.	Br J Hosp Med (Lond)	Br. J. Hosp. Med. (Lond)	British Journal of Hospital Medicine
+CDA journal	CDA J	CDA J.	CDA Journal
+CDA journal of the California Dental Association	CDA J	CDA J.	CDA Journal
+CIM	Clin Invest Med	Clin. Invest. Med.	Clinical and Investigative Medicine. Médecine Clinique Et Experimentale
+Cancer journal (Sudbury, Mass.)	Cancer J	Cancer J.	The Cancer Journal
+Cardiology research and practice	Cardiol Res Pract	Cardiol. Res. Pract.	Cardiology Research and Practice
+Cardiology research and practice.	Cardiol Res Pract	Cardiol. Res. Pract.	Cardiology Research and Practice
+Cardiothoracic imaging	Radiol Cardiothorac Imaging	Radiol. Cardiothorac. Imaging	Radiology. Cardiothoracic Imaging
+Case Report. Vet. Med	Case Rep Vet Med	Case Rep. Vet. Med.	Case Reports in Veterinary Medicine
+Case Report. Vet. Med.	Case Rep Vet Med	Case Rep. Vet. Med.	Case Reports in Veterinary Medicine
+Case Reports in Veterinary Medicine	Case Rep Vet Med	Case Rep. Vet. Med.	Case Reports in Veterinary Medicine
+Case reports in anesthesiology	Case Rep Anesthesiol	Case Rep. Anesthesiol.	Case Reports in Anesthesiology
+Case reports in anesthesiology.	Case Rep Anesthesiol	Case Rep. Anesthesiol.	Case Reports in Anesthesiology
+Case reports in cardiology	Case Rep Cardiol	Case Rep. Cardiol.	Case Reports in Cardiology
+Case reports in cardiology.	Case Rep Cardiol	Case Rep. Cardiol.	Case Reports in Cardiology
+Case reports in critical care	Case Rep Crit Care	Case Rep. Crit. Care	Case Reports in Critical Care
+Case reports in critical care.	Case Rep Crit Care	Case Rep. Crit. Care	Case Reports in Critical Care
+Case reports in dentistry	Case Rep Dent	Case Rep. Dent.	Case Reports in Dentistry
+Case reports in dentistry.	Case Rep Dent	Case Rep. Dent.	Case Reports in Dentistry
+Case reports in dermatological medicine	Case Rep Dermatol Med	Case Rep. Dermatol. Med.	Case Reports in Dermatological Medicine
+Case reports in dermatological medicine.	Case Rep Dermatol Med	Case Rep. Dermatol. Med.	Case Reports in Dermatological Medicine
+Case reports in emergency medicine	Case Rep Emerg Med	Case Rep. Emerg. Med.	Case Reports in Emergency Medicine
+Case reports in emergency medicine.	Case Rep Emerg Med	Case Rep. Emerg. Med.	Case Reports in Emergency Medicine
+Case reports in endocrinology	Case Rep Endocrinol	Case Rep. Endocrinol.	Case Reports in Endocrinology
+Case reports in endocrinology.	Case Rep Endocrinol	Case Rep. Endocrinol.	Case Reports in Endocrinology
+Case reports in gastrointestinal medicine	Case Rep Gastrointest Med	Case Rep. Gastrointest. Med.	Case Reports in Gastrointestinal Medicine
+Case reports in gastrointestinal medicine.	Case Rep Gastrointest Med	Case Rep. Gastrointest. Med.	Case Reports in Gastrointestinal Medicine
+Case reports in genetics	Case Rep Genet	Case Rep. Genet.	Case Reports in Genetics
+Case reports in genetics.	Case Rep Genet	Case Rep. Genet.	Case Reports in Genetics
+Case reports in hematology	Case Rep Hematol	Case Rep. Hematol.	Case Reports in Hematology
+Case reports in hematology.	Case Rep Hematol	Case Rep. Hematol.	Case Reports in Hematology
+Case reports in immunology	Case Reports Immunol	Case Reports Immunol.	Case Reports in Immunology
+Case reports in immunology.	Case Reports Immunol	Case Reports Immunol.	Case Reports in Immunology
+Case reports in medicine	Case Rep Med	Case Rep. Med.	Case Reports in Medicine
+Case reports in medicine.	Case Rep Med	Case Rep. Med.	Case Reports in Medicine
+Case reports in nephrology	Case Rep Nephrol	Case Rep. Nephrol.	Case Reports in Nephrology
+Case reports in nephrology.	Case Rep Nephrol	Case Rep. Nephrol.	Case Reports in Nephrology
+Case reports in neurological medicine	Case Rep Neurol Med	Case Rep. Neurol. Med.	Case Reports in Neurological Medicine
+Case reports in neurological medicine.	Case Rep Neurol Med	Case Rep. Neurol. Med.	Case Reports in Neurological Medicine
+Case reports in obstetrics and gynecology	Case Rep Obstet Gynecol	Case Rep. Obstet. Gynecol.	Case Reports in Obstetrics and Gynecology
+Case reports in obstetrics and gynecology.	Case Rep Obstet Gynecol	Case Rep. Obstet. Gynecol.	Case Reports in Obstetrics and Gynecology
+Case reports in oncological medicine	Case Rep Oncol Med	Case Rep. Oncol. Med.	Case Reports in Oncological Medicine
+Case reports in oncological medicine.	Case Rep Oncol Med	Case Rep. Oncol. Med.	Case Reports in Oncological Medicine
+Case reports in ophthalmological medicine	Case Rep Ophthalmol Med	Case Rep. Ophthalmol. Med.	Case Reports in Ophthalmological Medicine
+Case reports in ophthalmological medicine.	Case Rep Ophthalmol Med	Case Rep. Ophthalmol. Med.	Case Reports in Ophthalmological Medicine
+Case reports in orthopedics	Case Rep Orthop	Case Rep. Orthop.	Case Reports in Orthopedics
+Case reports in orthopedics.	Case Rep Orthop	Case Rep. Orthop.	Case Reports in Orthopedics
+Case reports in otolaryngology	Case Rep Otolaryngol	Case Rep. Otolaryngol.	Case Reports in Otolaryngology
+Case reports in otolaryngology.	Case Rep Otolaryngol	Case Rep. Otolaryngol.	Case Reports in Otolaryngology
+Case reports in pathology	Case Rep Pathol	Case Rep. Pathol.	Case Reports in Pathology
+Case reports in pathology.	Case Rep Pathol	Case Rep. Pathol.	Case Reports in Pathology
+Case reports in pediatrics	Case Rep Pediatr	Case Rep. Pediatr.	Case Reports in Pediatrics
+Case reports in pediatrics.	Case Rep Pediatr	Case Rep. Pediatr.	Case Reports in Pediatrics
+Case reports in pulmonology	Case Rep Pulmonol	Case Rep. Pulmonol.	Case Reports in Pulmonology
+Case reports in pulmonology.	Case Rep Pulmonol	Case Rep. Pulmonol.	Case Reports in Pulmonology
+Case reports in radiology	Case Rep Radiol	Case Rep. Radiol.	Case Reports in Radiology
+Case reports in radiology.	Case Rep Radiol	Case Rep. Radiol.	Case Reports in Radiology
+Case reports in surgery	Case Rep Surg	Case Rep. Surg.	Case Reports in Surgery
+Case reports in surgery.	Case Rep Surg	Case Rep. Surg.	Case Reports in Surgery
+Case reports in vascular medicine	Case Rep Vasc Med	Case Rep. Vasc. Med.	Case Reports in Vascular Medicine
+Case reports in vascular medicine.	Case Rep Vasc Med	Case Rep. Vasc. Med.	Case Reports in Vascular Medicine
+Case reports in veterinary medicine	Case Rep Vet Med	Case Rep. Vet. Med.	Case Reports in Veterinary Medicine
+Case reports in veterinary medicine.	Case Rep Vet Med	Case Rep. Vet. Med.	Case Reports in Veterinary Medicine
+Clinical and investigative medicine	Clin Invest Med	Clin. Invest. Med.	Clinical and Investigative Medicine. Médecine Clinique Et Experimentale
+Clinical and investigative medicine. Médecine clinique et experimentale	Clin Invest Med	Clin. Invest. Med.	Clinical and Investigative Medicine. Médecine Clinique Et Experimentale
+Clinical and investigative medicine. Médecine clinique et experimentale.	Clin Invest Med	Clin. Invest. Med.	Clinical and Investigative Medicine. Médecine Clinique Et Experimentale
+Contemporary oncology (Poznań, Poland)	Contemp Oncol (Pozn)	Contemp. Oncol. (Pozn)	Contemporary Oncology = Współczesna Onkologia
+Contemporary oncology = Współczesna onkologia	Contemp Oncol (Pozn)	Contemp. Oncol. (Pozn)	Contemporary Oncology = Współczesna Onkologia
+Contemporary oncology = Współczesna onkologia.	Contemp Oncol (Pozn)	Contemp. Oncol. (Pozn)	Contemporary Oncology = Współczesna Onkologia
+Critical care research and practice	Crit Care Res Pract	Crit. Care Res. Pract.	Critical Care Research and Practice
+Critical care research and practice.	Crit Care Res Pract	Crit. Care Res. Pract.	Critical Care Research and Practice
+Current gerontology & geriatrics research	Curr Gerontol Geriatr Res	Curr. Gerontol. Geriatr. Res.	Current Gerontology and Geriatrics Research
+Current gerontology and geriatrics research	Curr Gerontol Geriatr Res	Curr. Gerontol. Geriatr. Res.	Current Gerontology and Geriatrics Research
+Current gerontology and geriatrics research.	Curr Gerontol Geriatr Res	Curr. Gerontol. Geriatr. Res.	Current Gerontology and Geriatrics Research
+DRT	Depress Res Treat	Depress. Res. Treat.	Depression Research and Treatment
+Depression research and treatment	Depress Res Treat	Depress. Res. Treat.	Depression Research and Treatment
+Depression research and treatment.	Depress Res Treat	Depress. Res. Treat.	Depression Research and Treatment
+Dermatology research and practice	Dermatol Res Pract	Dermatol. Res. Pract.	Dermatology Research and Practice
+Dermatology research and practice.	Dermatol Res Pract	Dermatol. Res. Pract.	Dermatology Research and Practice
+EHMH	Eur J Hist Med Health	Eur. J. Hist. Med. Health	European Journal for the History of Medicine and Health
+Emergency medicine international	Emerg Med Int	Emerg. Med. Int.	Emergency Medicine International
+Emergency medicine international.	Emerg Med Int	Emerg. Med. Int.	Emergency Medicine International
+European journal for the history of medicine and health	Eur J Hist Med Health	Eur. J. Hist. Med. Health	European Journal for the History of Medicine and Health
+European journal for the history of medicine and health.	Eur J Hist Med Health	Eur. J. Hist. Med. Health	European Journal for the History of Medicine and Health
+European journal of public health	Eur J Public Health	Eur. J. Public Health	European Journal of Public Health
+European journal of public health.	Eur J Public Health	Eur. J. Public Health	European Journal of Public Health
+Frontiers in Nuclear Medicine	Front Nucl Med	Front. Nucl. Med.	Frontiers in Nuclear Medicine
+Frontiers in nuclear medicine	Front Nucl Med	Front. Nucl. Med.	Frontiers in Nuclear Medicine
+Frontiers in nuclear medicine.	Front Nucl Med	Front. Nucl. Med.	Frontiers in Nuclear Medicine
+GIM open	Genet Med Open	Genet. Med. Open	Genetics in Medicine Open
+GastroHep	GastroHep	GastroHep	GastroHep
+GastroHep.	GastroHep	GastroHep	GastroHep
+Gastroenterology research and practice	Gastroenterol Res Pract	Gastroenterol. Res. Pract.	Gastroenterology Research and Practice
+Gastroenterology research and practice.	Gastroenterol Res Pract	Gastroenterol. Res. Pract.	Gastroenterology Research and Practice
+Genetics in medicine open	Genet Med Open	Genet. Med. Open	Genetics in Medicine Open
+Genetics in medicine open.	Genet Med Open	Genet. Med. Open	Genetics in Medicine Open
+Grp	Gastroenterol Res Pract	Gastroenterol. Res. Pract.	Gastroenterology Research and Practice
+HEPL	Health Econ Policy Law	Health Econ. Policy. Law	Health Economics, Policy, and Law
+Health economics, policy, and law	Health Econ Policy Law	Health Econ. Policy. Law	Health Economics, Policy, and Law
+Health economics, policy, and law.	Health Econ Policy Law	Health Econ. Policy. Law	Health Economics, Policy, and Law
+Hungarian oncology	Magy Onkol	Magy. Onkol.	Magyar Onkologia
+IJAD	Int J Alzheimers Dis	Int. J. Alzheimers. Dis.	International Journal of Alzheimer's Disease
+IJG	Int J Genomics	Int. J. Genomics	International Journal of Genomics
+IJTA	Int J Telemed Appl	Int. J. Telemed. Appl.	International Journal of Telemedicine and Applications
+In vitro models	In Vitro Model	In Vitro Model.	In Vitro Models
+In vitro models.	In Vitro Model	In Vitro Model.	In Vitro Models
+Indoor air	Indoor Air	Indoor Air	Indoor Air
+Indoor air.	Indoor Air	Indoor Air	Indoor Air
+Int j Alzheimer dis	Int J Alzheimers Dis	Int. J. Alzheimers. Dis.	International Journal of Alzheimer's Disease
+Int. J. Genomics	Int J Genomics	Int. J. Genomics	International Journal of Genomics
+Interdisciplinary perspectives on infectious diseases	Interdiscip Perspect Infect Dis	Interdiscip. Perspect. Infect. Dis.	Interdisciplinary Perspectives on Infectious Diseases
+Interdisciplinary perspectives on infectious diseases.	Interdiscip Perspect Infect Dis	Interdiscip. Perspect. Infect. Dis.	Interdisciplinary Perspectives on Infectious Diseases
+International Journal of Genomics	Int J Genomics	Int. J. Genomics	International Journal of Genomics
+International journal of Alzheimer's disease	Int J Alzheimers Dis	Int. J. Alzheimers. Dis.	International Journal of Alzheimer's Disease
+International journal of Alzheimer's disease.	Int J Alzheimers Dis	Int. J. Alzheimers. Dis.	International Journal of Alzheimer's Disease
+International journal of biomaterials	Int J Biomater	Int. J. Biomater.	International Journal of Biomaterials
+International journal of biomaterials.	Int J Biomater	Int. J. Biomater.	International Journal of Biomaterials
+International journal of cell biology	Int J Cell Biol	Int. J. Cell Biol.	International Journal of Cell Biology
+International journal of cell biology.	Int J Cell Biol	Int. J. Cell Biol.	International Journal of Cell Biology
+International journal of dentistry	Int J Dent	Int. J. Dent.	International Journal of Dentistry
+International journal of dentistry.	Int J Dent	Int. J. Dent.	International Journal of Dentistry
+International journal of food science	Int J Food Sci	Int. J. Food Sci.	International Journal of Food Science
+International journal of food science.	Int J Food Sci	Int. J. Food Sci.	International Journal of Food Science
+International journal of genomics	Int J Genomics	Int. J. Genomics	International Journal of Genomics
+International journal of genomics.	Int J Genomics	Int. J. Genomics	International Journal of Genomics
+International journal of hepatology	Int J Hepatol	Int. J. Hepatol.	International Journal of Hepatology
+International journal of hepatology.	Int J Hepatol	Int. J. Hepatol.	International Journal of Hepatology
+International journal of hypertension	Int J Hypertens	Int. J. Hypertens.	International Journal of Hypertension
+International journal of hypertension.	Int J Hypertens	Int. J. Hypertens.	International Journal of Hypertension
+International journal of inflammation	Int J Inflam	Int. J. Inflam.	International Journal of Inflammation
+International journal of inflammation.	Int J Inflam	Int. J. Inflam.	International Journal of Inflammation
+International journal of microbiology	Int J Microbiol	Int. J. Microbiol.	International Journal of Microbiology
+International journal of microbiology.	Int J Microbiol	Int. J. Microbiol.	International Journal of Microbiology
+International journal of nephrology	Int J Nephrol	Int. J. Nephrol.	International Journal of Nephrology
+International journal of nephrology.	Int J Nephrol	Int. J. Nephrol.	International Journal of Nephrology
+International journal of pediatrics	Int J Pediatr	Int. J. Pediatr.	International Journal of Pediatrics
+International journal of pediatrics.	Int J Pediatr	Int. J. Pediatr.	International Journal of Pediatrics
+International journal of reproductive medicine	Int J Reprod Med	Int. J. Reprod. Med.	International Journal of Reproductive Medicine
+International journal of reproductive medicine.	Int J Reprod Med	Int. J. Reprod. Med.	International Journal of Reproductive Medicine
+International journal of rheumatology	Int J Rheumatol	Int. J. Rheumatol.	International Journal of Rheumatology
+International journal of rheumatology.	Int J Rheumatol	Int. J. Rheumatol.	International Journal of Rheumatology
+International journal of telemedicine and applications	Int J Telemed Appl	Int. J. Telemed. Appl.	International Journal of Telemedicine and Applications
+International journal of telemedicine and applications.	Int J Telemed Appl	Int. J. Telemed. Appl.	International Journal of Telemedicine and Applications
+International journal of vascular medicine	Int J Vasc Med	Int. J. Vasc. Med.	International Journal of Vascular Medicine
+International journal of vascular medicine.	Int J Vasc Med	Int. J. Vasc. Med.	International Journal of Vascular Medicine
+Italian journal of anatomy and embryology	Ital J Anat Embryol	Ital. J. Anat. Embryol.	Italian Journal of Anatomy and Embryology = Archivio Italiano Di Anatomia Ed Embriologia
+Italian journal of anatomy and embryology = Archivio italiano di anatomia ed embriologia	Ital J Anat Embryol	Ital. J. Anat. Embryol.	Italian Journal of Anatomy and Embryology = Archivio Italiano Di Anatomia Ed Embriologia
+Italian journal of anatomy and embryology = Archivio italiano di anatomia ed embriologia.	Ital J Anat Embryol	Ital. J. Anat. Embryol.	Italian Journal of Anatomy and Embryology = Archivio Italiano Di Anatomia Ed Embriologia
+J INTERVENT CARDIOL	J Interv Cardiol	J. Interv. Cardiol.	Journal of Interventional Cardiology
+J Okla Med Ass	J Okla State Med Assoc	J. Okla. State Med. Assoc.	The Journal of the Oklahoma State Medical Association
+J. Oklahoma M. Ass	J Okla State Med Assoc	J. Okla. State Med. Assoc.	The Journal of the Oklahoma State Medical Association
+J. Oklahoma M. Ass.	J Okla State Med Assoc	J. Okla. State Med. Assoc.	The Journal of the Oklahoma State Medical Association
+J. hip surg	J Hip Surg	J. Hip Surg.	The Journal of Hip Surgery
+J. hip surg.	J Hip Surg	J. Hip Surg.	The Journal of Hip Surgery
+JHIP	J Hip Surg	J. Hip Surg.	The Journal of Hip Surgery
+JMIR perioperative medicine	JMIR Perioper Med	JMIR Perioper. Med.	JMIR Perioperative Medicine
+JMIR perioperative medicine.	JMIR Perioper Med	JMIR Perioper. Med.	JMIR Perioperative Medicine
+JNUME	J Nutr Metab	J. Nutr. Metab.	Journal of Nutrition and Metabolism
+JOCPD	J Clin Pediatr Dent	J. Clin. Pediatr. Dent.	The Journal of Clinical Pediatric Dentistry
+JPOP	JMIR Perioper Med	JMIR Perioper. Med.	JMIR Perioperative Medicine
+JT	J Toxicol	J. Toxicol.	Journal of Toxicology
+Japanese journal for history of pharmacy	Yakushigaku Zasshi	Yakushigaku Zasshi	Yakushigaku Zasshi
+Japanese journal of history of pharmacy	Yakushigaku Zasshi	Yakushigaku Zasshi	Yakushigaku Zasshi
+Journal - Oklahoma State Medical Association	J Okla State Med Assoc	J. Okla. State Med. Assoc.	The Journal of the Oklahoma State Medical Association
+Journal of Japanese history of pharmacy	Yakushigaku Zasshi	Yakushigaku Zasshi	Yakushigaku Zasshi
+Journal of analytical methods in chemistry	J Anal Methods Chem	J. Anal. Methods Chem.	Journal of Analytical Methods in Chemistry
+Journal of analytical methods in chemistry.	J Anal Methods Chem	J. Anal. Methods Chem.	Journal of Analytical Methods in Chemistry
+Journal of cancer epidemiology	J Cancer Epidemiol	J. Cancer Epidemiol.	Journal of Cancer Epidemiology
+Journal of cancer epidemiology.	J Cancer Epidemiol	J. Cancer Epidemiol.	Journal of Cancer Epidemiology
+Journal of interventional cardiology	J Interv Cardiol	J. Interv. Cardiol.	Journal of Interventional Cardiology
+Journal of interventional cardiology.	J Interv Cardiol	J. Interv. Cardiol.	Journal of Interventional Cardiology
+Journal of medical Internet research perioperative medicine	JMIR Perioper Med	JMIR Perioper. Med.	JMIR Perioperative Medicine
+Journal of nucleic acids	J Nucleic Acids	J. Nucleic Acids	Journal of Nucleic Acids
+Journal of nucleic acids.	J Nucleic Acids	J. Nucleic Acids	Journal of Nucleic Acids
+Journal of nutrition and metabolism	J Nutr Metab	J. Nutr. Metab.	Journal of Nutrition and Metabolism
+Journal of nutrition and metabolism.	J Nutr Metab	J. Nutr. Metab.	Journal of Nutrition and Metabolism
+Journal of ophthalmology	J Ophthalmol	J. Ophthalmol.	Journal of Ophthalmology
+Journal of ophthalmology.	J Ophthalmol	J. Ophthalmol.	Journal of Ophthalmology
+Journal of osteoporosis	J Osteoporos	J. Osteoporos.	Journal of Osteoporosis
+Journal of osteoporosis.	J Osteoporos	J. Osteoporos.	Journal of Osteoporosis
+Journal of parasitology research	J Parasitol Res	J. Parasitol. Res.	Journal of Parasitology Research
+Journal of parasitology research.	J Parasitol Res	J. Parasitol. Res.	Journal of Parasitology Research
+Journal of rhinology : official journal of the Korean Rhinologic Society	J Rhinol	J. Rhinol.	Journal of Rhinology : Official Journal of the Korean Rhinologic Society
+Journal of rhinology : official journal of the Korean Rhinologic Society.	J Rhinol	J. Rhinol.	Journal of Rhinology : Official Journal of the Korean Rhinologic Society
+Journal of skin cancer	J Skin Cancer	J. Skin Cancer	Journal of Skin Cancer
+Journal of skin cancer.	J Skin Cancer	J. Skin Cancer	Journal of Skin Cancer
+Journal of spectroscopy	J Spectrosc (Hindawi)	J. Spectrosc. (Hindawi)	Journal of Spectroscopy
+Journal of spectroscopy (Hindawi)	J Spectrosc (Hindawi)	J. Spectrosc. (Hindawi)	Journal of Spectroscopy
+Journal of spectroscopy.	J Spectrosc (Hindawi)	J. Spectrosc. (Hindawi)	Journal of Spectroscopy
+Journal of thyroid research	J Thyroid Res	J. Thyroid Res.	Journal of Thyroid Research
+Journal of thyroid research.	J Thyroid Res	J. Thyroid Res.	Journal of Thyroid Research
+Journal of toxicology	J Toxicol	J. Toxicol.	Journal of Toxicology
+Journal of toxicology.	J Toxicol	J. Toxicol.	Journal of Toxicology
+Journal of transplantation	J Transplant	J. Transplant.	Journal of Transplantation
+Journal of transplantation.	J Transplant	J. Transplant.	Journal of Transplantation
+Journal of tropical medicine	J Trop Med	J. Trop. Med.	Journal of Tropical Medicine
+Journal of tropical medicine.	J Trop Med	J. Trop. Med.	Journal of Tropical Medicine
+MIS	Minim Invasive Surg	Minim. Invasive Surg.	Minimally Invasive Surgery
+Magyar onkologia	Magy Onkol	Magy. Onkol.	Magyar Onkologia
+Magyar onkologia.	Magy Onkol	Magy. Onkol.	Magyar Onkologia
+Mental illness	Ment Illn	Ment. Illn.	Mental Illness
+Mental illness.	Ment Illn	Ment. Illn.	Mental Illness
+Médecine clinique et experimentale	Clin Invest Med	Clin. Invest. Med.	Clinical and Investigative Medicine. Médecine Clinique Et Experimentale
+Minimally invasive surgery	Minim Invasive Surg	Minim. Invasive Surg.	Minimally Invasive Surgery
+Minimally invasive surgery.	Minim Invasive Surg	Minim. Invasive Surg.	Minimally Invasive Surgery
+Multiple sclerosis international	Mult Scler Int	Mult. Scler. Int.	Multiple Sclerosis International
+Multiple sclerosis international.	Mult Scler Int	Mult. Scler. Int.	Multiple Sclerosis International
+N Carolina Med J	N C Med J	N. C. Med. J.	North Carolina Medical Journal
+N. Carolina M. J	N C Med J	N. C. Med. J.	North Carolina Medical Journal
+N. Carolina M. J.	N C Med J	N. C. Med. J.	North Carolina Medical Journal
+NCMJ	N C Med J	N. C. Med. J.	North Carolina Medical Journal
+Nanophotonics	Nanophotonics	Nanophotonics	Nanophotonics
+Nanophotonics (Berlin, Germany)	Nanophotonics	Nanophotonics	Nanophotonics
+Nanophotonics.	Nanophotonics	Nanophotonics	Nanophotonics
+Neuro sciences	Neurosciences (Riyadh)	Neurosciences (Riyadh)	Neurosciences : the Official Journal of the Pan Arab Union of Neurological Sciences
+Neurology research international	Neurol Res Int	Neurol. Res. Int.	Neurology Research International
+Neurology research international.	Neurol Res Int	Neurol. Res. Int.	Neurology Research International
+Neurosciences (Riyadh, Saudi Arabia)	Neurosciences (Riyadh)	Neurosciences (Riyadh)	Neurosciences : the Official Journal of the Pan Arab Union of Neurological Sciences
+Neurosciences : the official journal of the Pan Arab Union of Neurological Sciences	Neurosciences (Riyadh)	Neurosciences (Riyadh)	Neurosciences : the Official Journal of the Pan Arab Union of Neurological Sciences
+Neurosciences : the official journal of the Pan Arab Union of Neurological Sciences.	Neurosciences (Riyadh)	Neurosciences (Riyadh)	Neurosciences : the Official Journal of the Pan Arab Union of Neurological Sciences
+New directions for child and adolescent development	New Dir Child Adolesc Dev	New Dir. Child Adolesc. Dev.	New Directions for Child and Adolescent Development
+New directions for child and adolescent development.	New Dir Child Adolesc Dev	New Dir. Child Adolesc. Dev.	New Directions for Child and Adolescent Development
+North Carolina M. J	N C Med J	N. C. Med. J.	North Carolina Medical Journal
+North Carolina M. J.	N C Med J	N. C. Med. J.	North Carolina Medical Journal
+North Carolina medical journal	N C Med J	N. C. Med. J.	North Carolina Medical Journal
+North Carolina medical journal for doctors and their patients	N C Med J	N. C. Med. J.	North Carolina Medical Journal
+North Carolina medical journal.	N C Med J	N. C. Med. J.	North Carolina Medical Journal
+Nursing research and practice	Nurs Res Pract	Nurs. Res. Pract.	Nursing Research and Practice
+Nursing research and practice.	Nurs Res Pract	Nurs. Res. Pract.	Nursing Research and Practice
+Obstetrics and gynecology international	Obstet Gynecol Int	Obstet. Gynecol. Int.	Obstetrics and Gynecology International
+Obstetrics and gynecology international.	Obstet Gynecol Int	Obstet. Gynecol. Int.	Obstetrics and Gynecology International
+Okajima Folia Anat Jap	Okajimas Folia Anat Jpn	Okajimas Folia Anat. Jpn.	Okajimas Folia Anatomica Japonica
+Okajima foria anatomika Yaponika	Okajimas Folia Anat Jpn	Okajimas Folia Anat. Jpn.	Okajimas Folia Anatomica Japonica
+Okajimas fol. anat	Okajimas Folia Anat Jpn	Okajimas Folia Anat. Jpn.	Okajimas Folia Anatomica Japonica
+Okajimas fol. anat.	Okajimas Folia Anat Jpn	Okajimas Folia Anat. Jpn.	Okajimas Folia Anatomica Japonica
+Okajimas folia anatomica Japonica	Okajimas Folia Anat Jpn	Okajimas Folia Anat. Jpn.	Okajimas Folia Anatomica Japonica
+Okajimas folia anatomica Japonica.	Okajimas Folia Anat Jpn	Okajimas Folia Anat. Jpn.	Okajimas Folia Anatomica Japonica
+PPAR research	PPAR Res	PPAR Res.	PPAR Research
+PPAR research.	PPAR Res	PPAR Res.	PPAR Research
+Parasitology research	J Parasitol Res	J. Parasitol. Res.	Journal of Parasitology Research
+Parkinson's disease	Parkinsons Dis	Parkinsons. Dis.	Parkinson's Disease
+Parkinson's disease.	Parkinsons Dis	Parkinsons. Dis.	Parkinson's Disease
+Pathogens	Pathogens	Pathogens	Pathogens
+Pathogens (Basel, Switzerland)	Pathogens	Pathogens	Pathogens
+Pathogens.	Pathogens	Pathogens	Pathogens
+Pediatric diabetes	Pediatr Diabetes	Pediatr. Diabetes	Pediatric Diabetes
+Pediatric diabetes.	Pediatr Diabetes	Pediatr. Diabetes	Pediatric Diabetes
+Peroxsimone proliferator-activated receptors research	PPAR Res	PPAR Res.	PPAR Research
+Perspectives in psychiatric care	Perspect Psychiatr Care	Perspect. Psychiatr. Care	Perspectives in Psychiatric Care
+Perspectives in psychiatric care.	Perspect Psychiatr Care	Perspect. Psychiatr. Care	Perspectives in Psychiatric Care
+Plant biotechnology journal	Plant Biotechnol J	Plant Biotechnol. J.	Plant Biotechnology Journal
+Plant biotechnology journal.	Plant Biotechnol J	Plant Biotechnol. J.	Plant Biotechnology Journal
+Prostate cancer	Prostate Cancer	Prostate Cancer	Prostate Cancer
+Prostate cancer.	Prostate Cancer	Prostate Cancer	Prostate Cancer
+RAI	Radiol Artif Intell	Radiol. Artif. Intell.	Radiology. Artificial Intelligence
+Radiology. Artificial intelligence	Radiol Artif Intell	Radiol. Artif. Intell.	Radiology. Artificial Intelligence
+Radiology. Artificial intelligence.	Radiol Artif Intell	Radiol. Artif. Intell.	Radiology. Artificial Intelligence
+Radiology. Cardiothoracic imaging	Radiol Cardiothorac Imaging	Radiol. Cardiothorac. Imaging	Radiology. Cardiothoracic Imaging
+Radiology. Cardiothoracic imaging.	Radiol Cardiothorac Imaging	Radiol. Cardiothorac. Imaging	Radiology. Cardiothoracic Imaging
+Rehabilitation research and practice	Rehabil Res Pract	Rehabil. Res. Pract.	Rehabilitation Research and Practice
+Rehabilitation research and practice.	Rehabil Res Pract	Rehabil. Res. Pract.	Rehabilitation Research and Practice
+Revista chilena de infectología : órgano oficial de la Sociedad Chilena de Infectología	Rev Chilena Infectol	Rev. Chilena Infectol.	Revista Chilena De infectología : Órgano Oficial De La Sociedad Chilena De Infectología
+Revista chilena de infectología : órgano oficial de la Sociedad Chilena de Infectología.	Rev Chilena Infectol	Rev. Chilena Infectol.	Revista Chilena De infectología : Órgano Oficial De La Sociedad Chilena De Infectología
+S:VIN	Stroke Vasc Interv Neurol	Stroke Vasc. Interv. Neurol.	Stroke : Vascular and Interventional Neurology
+SCI	Stem Cells Int	Stem Cells Int.	Stem Cells International
+SVIN	Stroke Vasc Interv Neurol	Stroke Vasc. Interv. Neurol.	Stroke : Vascular and Interventional Neurology
+Schizophrenia research and treatment	Schizophr Res Treatment	Schizophr. Res. Treatment	Schizophrenia Research and Treatment
+Schizophrenia research and treatment.	Schizophr Res Treatment	Schizophr. Res. Treatment	Schizophrenia Research and Treatment
+Scientifica	Scientifica (Cairo)	Scientifica (Cairo)	Scientifica
+Scientifica.	Scientifica (Cairo)	Scientifica (Cairo)	Scientifica
+Self-learning series	Am Coll Physicians Self Learn Ser	Am. Coll. Physicians Self Learn. Ser.	American College of Physicians Self Learning Series
+Spectroscopy	J Spectrosc (Hindawi)	J. Spectrosc. (Hindawi)	Journal of Spectroscopy
+Stem cells international	Stem Cells Int	Stem Cells Int.	Stem Cells International
+Stem cells international.	Stem Cells Int	Stem Cells Int.	Stem Cells International
+Stroke (Hoboken, N.J.)	Stroke Vasc Interv Neurol	Stroke Vasc. Interv. Neurol.	Stroke : Vascular and Interventional Neurology
+Stroke : vascular and interventional neurology	Stroke Vasc Interv Neurol	Stroke Vasc. Interv. Neurol.	Stroke : Vascular and Interventional Neurology
+Stroke : vascular and interventional neurology.	Stroke Vasc Interv Neurol	Stroke Vasc. Interv. Neurol.	Stroke : Vascular and Interventional Neurology
+Stroke research and treatment	Stroke Res Treat	Stroke Res. Treat.	Stroke Research and Treatment
+Stroke research and treatment.	Stroke Res Treat	Stroke Res. Treat.	Stroke Research and Treatment
+Stroke vasc. interv. neurol	Stroke Vasc Interv Neurol	Stroke Vasc. Interv. Neurol.	Stroke : Vascular and Interventional Neurology
+Stroke vasc. interv. neurol.	Stroke Vasc Interv Neurol	Stroke Vasc. Interv. Neurol.	Stroke : Vascular and Interventional Neurology
+Stroke: vascular and interventional neurology	Stroke Vasc Interv Neurol	Stroke Vasc. Interv. Neurol.	Stroke : Vascular and Interventional Neurology
+Surgery research and practice	Surg Res Pract	Surg. Res. Pract.	Surgery Research and Practice
+Surgery research and practice.	Surg Res Pract	Surg. Res. Pract.	Surgery Research and Practice
+TSM	Transl Sports Med	Transl. Sports Med.	Translational Sports Medicine
+Texas nursing	Tex Nurs	Tex. Nurs.	Texas Nursing
+Texas nursing.	Tex Nurs	Tex. Nurs.	Texas Nursing
+The Journal of clinical pediatric dentistry	J Clin Pediatr Dent	J. Clin. Pediatr. Dent.	The Journal of Clinical Pediatric Dentistry
+The Journal of clinical pediatric dentistry.	J Clin Pediatr Dent	J. Clin. Pediatr. Dent.	The Journal of Clinical Pediatric Dentistry
+The Journal of hip surgery	J Hip Surg	J. Hip Surg.	The Journal of Hip Surgery
+The Journal of the Oklahoma State Medical Association	J Okla State Med Assoc	J. Okla. State Med. Assoc.	The Journal of the Oklahoma State Medical Association
+The Journal of the Oklahoma State Medical Association.	J Okla State Med Assoc	J. Okla. State Med. Assoc.	The Journal of the Oklahoma State Medical Association
+The Washington nurse	Wash Nurse	Wash. Nurse	The Washington Nurse
+The Washington nurse.	Wash Nurse	Wash. Nurse	The Washington Nurse
+The cancer journal	Cancer J	Cancer J.	The Cancer Journal
+The cancer journal.	Cancer J	Cancer J.	The Cancer Journal
+The journal of hip surgery	J Hip Surg	J. Hip Surg.	The Journal of Hip Surgery
+The journal of hip surgery.	J Hip Surg	J. Hip Surg.	The Journal of Hip Surgery
+Transl. sports med	Transl Sports Med	Transl. Sports Med.	Translational Sports Medicine
+Transl. sports med.	Transl Sports Med	Transl. Sports Med.	Translational Sports Medicine
+Translational sports medicine	Transl Sports Med	Transl. Sports Med.	Translational Sports Medicine
+Translational sports medicine.	Transl Sports Med	Transl. Sports Med.	Translational Sports Medicine
+Tuberculosis research and treatment	Tuberc Res Treat	Tuberc. Res. Treat.	Tuberculosis Research and Treatment
+Tuberculosis research and treatment.	Tuberc Res Treat	Tuberc. Res. Treat.	Tuberculosis Research and Treatment
+Veterinary medicine international	Vet Med Int	Vet. Med. Int.	Veterinary Medicine International
+Veterinary medicine international.	Vet Med Int	Vet. Med. Int.	Veterinary Medicine International
+Współczesna onkologia	Contemp Oncol (Pozn)	Contemp. Oncol. (Pozn)	Contemporary Oncology = Współczesna Onkologia
+Yakushigaku zasshi	Yakushigaku Zasshi	Yakushigaku Zasshi	Yakushigaku Zasshi
+Yakushigaku zasshi.	Yakushigaku Zasshi	Yakushigaku Zasshi	Yakushigaku Zasshi
+eGastroenterology	eGastroenterology	eGastroenterology	eGastroenterology
+eGastroenterology.	eGastroenterology	eGastroenterology	eGastroenterology
